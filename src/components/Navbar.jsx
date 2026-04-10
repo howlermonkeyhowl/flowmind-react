@@ -86,7 +86,7 @@ export default function Navbar() {
         <div className={styles.right}>
           <div className={styles.liveChip}>
             <span className={styles.liveDot} />
-            Gemini 2.0 Flash
+         
           </div>
             <button
               className={styles.hamburger}
